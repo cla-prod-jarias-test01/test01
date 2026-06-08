@@ -1,2 +1,2 @@
 # test01
-test EasyCLA
+test EasyCLA Mailing
